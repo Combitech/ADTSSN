@@ -1,4 +1,6 @@
-![Nuget](https://img.shields.io/nuget/v/SnmpSharpNet)
+[![NuGet](https://img.shields.io/nuget/v/ADTSSN)](https://www.nuget.org/packages/ADTSSN)
+
+Fork of a fork of SnmpSharpNet
 
 # SnmpSharpNet
 Simple Network Management Protocol (SNMP) .Net library written in C# (csharp). Implements protocol version 1, 2 and 3. 
